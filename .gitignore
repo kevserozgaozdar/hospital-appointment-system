@@ -1,0 +1,16 @@
+# Local config / secrets
+config/database.php
+
+# Uploaded files
+uploads/doctors/*
+!uploads/doctors/.gitkeep
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs / temp
+*.log
+*.tmp

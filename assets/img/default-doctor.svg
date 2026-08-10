@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320" role="img" aria-label="Varsayilan doktor gorseli">
+  <rect width="480" height="320" fill="#e7f1ff"/>
+  <circle cx="240" cy="126" r="58" fill="#ffffff"/>
+  <path d="M142 286c12-58 52-92 98-92s86 34 98 92" fill="#ffffff"/>
+  <path d="M190 214h100v68H190z" fill="#0d6efd" opacity=".12"/>
+  <path d="M225 238h30v12h-30z" fill="#0d6efd"/>
+  <path d="M234 229h12v30h-12z" fill="#0d6efd"/>
+  <circle cx="220" cy="120" r="8" fill="#0b3d68"/>
+  <circle cx="260" cy="120" r="8" fill="#0b3d68"/>
+  <path d="M218 146c12 10 32 10 44 0" fill="none" stroke="#0b3d68" stroke-width="8" stroke-linecap="round"/>
+</svg>
